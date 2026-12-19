@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API Mock &amp; Test Lab</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="/">MOCK<span>PAD</span></a><span class="local-label" id="run-label"><i></i> Running on your computer</span></header>
+    <section class="intro"><div><p class="eyebrow">DEVELOPER TOOLKIT / 01</p><h1>Build the API <span>before the backend.</span></h1><p class="subheading">Create dependable mock endpoints and test the responses your frontend expects.</p></div><div class="intro-note"><span id="environment-note">LOCAL · PRIVATE · NO API KEY</span></div></section>
+    <div class="workspace">
+      <section class="panel create-panel">
+        <div class="panel-heading"><div><p class="eyebrow">MOCK CONFIGURATION</p><h2>Create an endpoint</h2></div><span class="step-number">01</span></div>
+        <form id="mock-form">
+          <div class="field-row"><label class="field">Method<select id="method"><option>GET</option><option>POST</option><option>PUT</option><option>PATCH</option><option>DELETE</option></select></label><label class="field">Status<select id="status"><option>200</option><option>201</option><option>202</option><option>400</option><option>404</option><option>500</option></select></label></div>
+          <label class="field">Path<input id="path" required value="/mock/hello" pattern="/mock/[A-Za-z0-9/_-]+" placeholder="/mock/products"></label>
+          <label class="field">Response JSON<textarea id="body" rows="7" required spellcheck="false">{
+  "message": "Hello from your mock API"
+}</textarea></label>
+          <p class="hint" id="storage-hint">The path must start with <code>/mock/</code>. Each mock is saved locally in this project.</p>
+          <p id="form-error" class="form-error" role="alert"></p>
+          <button class="button primary" type="submit">＋ Save mock endpoint</button>
+        </form>
+      </section>
+      <section class="right-column">
+        <section class="panel endpoints-panel">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR LOCAL API</p><h2>Endpoints <span id="endpoint-count" class="count-pill">0</span></h2></div><button id="refresh" class="text-button" type="button">↻ Refresh</button></div>
+          <div id="endpoint-list" class="endpoint-list" aria-live="polite"></div>
+        </section>
+        <section class="panel response-panel">
+          <div class="panel-heading"><div><p class="eyebrow">REQUEST RESULT</p><h2>Response console</h2></div><span id="response-status" class="response-status">READY</span></div>
+          <pre id="response-body">Choose an endpoint and press “Test” to see its response.</pre>
+        </section>
+      </section>
+    </div>
+    <footer><span>MOCKPAD <b>·</b> SHAPE THE RESPONSE BEFORE THE SERVICE</span><span>Built with Node.js <b>✳</b></span></footer>
+  </main>
+</body>
+</html>

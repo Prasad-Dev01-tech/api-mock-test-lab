@@ -1,0 +1,14 @@
+{
+  "name": "api-mock-test-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Create local mock endpoints and test their responses.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "dev:cloudflare": "npx --yes wrangler@4 dev",
+    "deploy": "npx --yes wrangler@4 deploy",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

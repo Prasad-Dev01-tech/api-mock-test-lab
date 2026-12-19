@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "prasad-api-mock-test-lab",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-19",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/w/*"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "MOCKS",
+      "id": "c777b0a232154294a9da21eadbe1765f"
+    }
+  ]
+}

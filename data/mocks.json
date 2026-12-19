@@ -1,0 +1,36 @@
+[
+  {
+    "id": "demo-products",
+    "method": "GET",
+    "path": "/mock/products",
+    "status": 200,
+    "body": [
+      {
+        "id": "p-101",
+        "name": "Demo Notebook",
+        "price": 8.5,
+        "stock": 24
+      }
+    ]
+  },
+  {
+    "id": "demo-orders",
+    "method": "POST",
+    "path": "/mock/orders",
+    "status": 201,
+    "body": {
+      "id": "order-demo-1",
+      "status": "created",
+      "message": "Mock order accepted"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/mock/hello",
+    "status": 200,
+    "body": {
+      "message": "Hello from your mock API"
+    },
+    "id": "a393ccea-1d3b-4c92-b861-143ead4f62e5"
+  }
+]
