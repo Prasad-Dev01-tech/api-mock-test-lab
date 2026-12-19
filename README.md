@@ -24,8 +24,6 @@ The Worker uses a Cloudflare KV namespace configured in `wrangler.jsonc`. To dep
 npm.cmd run deploy
 ```
 
-For GitHub automatic deployments, add the repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The workflow only deploys on pushes to `main` that change the Worker, public app, or deployment config.
-
 Cloudflare's free plan has request and KV quotas. This hosted demo is for learning and public samples, not private or production data.
 
 ## API
